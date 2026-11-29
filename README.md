@@ -115,7 +115,3 @@ The project resources support Python-based geospatial programming and include th
 - Jupyter Notebook: https://jupyter.org/
 - pytest: https://docs.pytest.org/
 - uv: https://docs.astral.sh/uv/
-
-## Acknowledgments
-
-This project was completed as part of the GIST 604B – Open Source GIS course at the University of Arizona to demonstrate the application of open-source Python libraries to geospatial data science, spatial analysis, and reproducible GIS workflows.
